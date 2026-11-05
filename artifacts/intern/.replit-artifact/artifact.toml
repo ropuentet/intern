@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "intern"
+description = "intern — a minimalist, arcade-styled internship interview practice tool. Users pick a role (product manager, software engineer, accounting), then practice from a pool of 50 common interview questions per role, one at a time with a 90-second countdown, and reveal a mini mind map of how an ideal answer is structured."
+version = "1.0.0"
+id = "artifacts/intern"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25300
+
+[services.development]
+run = "pnpm --filter @workspace/intern run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/intern", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/intern/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25300"
+BASE_PATH = "/"

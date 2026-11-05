@@ -1,6 +1,6 @@
-# [Project name]
+# intern
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+A minimalist, arcade-style internship interview practice tool: pick a role, answer one question at a time against a 90s timer, then reveal a mini mind map of an ideal answer's structure.
 
 ## Run & Operate
 
@@ -22,7 +22,8 @@ _Replace the heading above with the project's name, and this line with one sente
 
 ## Where things live
 
-_Populate as you build — short repo map plus pointers to the source-of-truth file for DB schema, API contracts, theme files, etc._
+- `artifacts/intern` — frontend-only web app (no backend/db)
+- `artifacts/intern/src/data/{pm,swe,accounting}.ts` — the 50-question banks per role + mind maps (built via `makeBank` in `build.ts`)
 
 ## Architecture decisions
 
@@ -34,7 +35,8 @@ _Describe the high-level user-facing capabilities of this app once they exist._
 
 ## User preferences
 
-_Populate as you build — explicit user instructions worth remembering across sessions._
+- everything in the ui must be lowercase; black background, white text, near-empty "beta / arcade" feel
+- keep it simple: role pick → question + 90s timer → done → mind map → next. nothing more.
 
 ## Gotchas
 

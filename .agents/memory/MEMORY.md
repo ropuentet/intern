@@ -1,0 +1,1 @@
+- [Lowercase-only UI](lowercase-fonts.md) — all text lowercase; display fonts must have lowercase glyphs (silkscreen doesn't)
