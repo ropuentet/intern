@@ -1,4 +1,4 @@
-export type RoleId = "pm" | "swe" | "accounting";
+export type RoleId = "accounting" | "aero" | "bd" | "ee" | "me" | "pm" | "swe" | "scm";
 
 export type QuestionCategory =
   | "behavioral"

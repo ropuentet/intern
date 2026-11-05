@@ -23,7 +23,7 @@ A minimalist, arcade-style internship interview practice tool: pick a role, answ
 ## Where things live
 
 - `artifacts/intern` — frontend-only web app (no backend/db)
-- `artifacts/intern/src/data/{pm,swe,accounting}.ts` — the 50-question banks per role + mind maps (built via `makeBank` in `build.ts`)
+- `artifacts/intern/src/data/*.ts` — one 50-question bank per role + mind maps (built via `makeBank` in `build.ts`). 8 roles: accounting & finance, aerospace, business development & sales, electrical, mechanical, product manager, software engineer, supply chain & logistics. `questions.ts` registers roles (kept a–z) for the home screen's scrolling list.
 
 ## Architecture decisions
 

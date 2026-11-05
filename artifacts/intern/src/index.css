@@ -445,3 +445,11 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:50;bac
 .draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw .5s ease-out forwards;}
 @keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
 .grow{transform-origin:top;animation:grow .4s ease-out both;}
+
+/* role list: short scrolling window that fades out at the edges */
+.role-scroll {
+  scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 28px, #000 calc(100% - 28px), transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 28px, #000 calc(100% - 28px), transparent 100%);
+}
+.role-scroll::-webkit-scrollbar { display: none; }
