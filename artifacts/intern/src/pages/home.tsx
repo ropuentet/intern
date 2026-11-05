@@ -33,7 +33,7 @@ export default function Home() {
       </div>
       <p className="rise mt-3 text-xs text-muted-foreground" style={{ animationDelay: "120ms" }}>one question. ninety seconds. no audience.</p>
 
-      <div className="mt-14 w-full max-w-md rise" style={{ animationDelay: "240ms" }}>
+      <div className="mt-14 w-full max-w-lg rise" style={{ animationDelay: "240ms" }}>
         <div
           ref={listRef}
           data-testid="list-roles"
