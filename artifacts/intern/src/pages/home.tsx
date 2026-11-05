@@ -6,9 +6,6 @@ export default function Home() {
   const [, navigate] = useLocation();
   const [sel, setSel] = useState<RoleId>("pm");
   const qs = getQuestions(sel);
-  const mix = ["behavioral", "situational", "technical", "motivational"]
-    .map((c) => [c, qs.filter((q) => q.category === c).length] as const)
-    .filter(([, n]) => n > 0);
 
   useEffect(() => {
     const h = (e: KeyboardEvent) => {
@@ -45,10 +42,6 @@ export default function Home() {
             </button>
           );
         })}
-      </div>
-
-      <div className="mt-6 h-4 text-[11px] text-muted-foreground" data-testid="text-pool">
-        {qs.length === 0 ? "pool loading. check back soon." : `${qs.length} questions · ${mix.map(([c, n]) => `${n} ${c}`).join(" · ")}`}
       </div>
 
       <button

@@ -37,6 +37,8 @@ _Describe the high-level user-facing capabilities of this app once they exist._
 
 - everything in the ui must be lowercase; black background, white text, near-empty "beta / arcade" feel
 - keep it simple: role pick → question + 90s timer → done → mind map → next. nothing more.
+- each session = fresh random order, no repeats until all 50 are done; then just prompt "start practice" again. timer hitting 0 auto-reveals the mind map.
+- no stats/counters: no question-mix line on home, no "01 / 50" during practice.
 
 ## Gotchas
 

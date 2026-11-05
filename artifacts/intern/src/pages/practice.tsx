@@ -44,7 +44,8 @@ export default function Practice() {
   const q = pool[idx];
 
   useEffect(() => {
-    if (revealed || finished || left <= 0) return;
+    if (revealed || finished) return;
+    if (left <= 0) { setRevealed(true); return; }
     const id = setTimeout(() => setLeft((l) => l - 1), 1000);
     return () => clearTimeout(id);
   }, [left, revealed, finished]);
@@ -90,13 +91,8 @@ export default function Practice() {
   if (finished) {
     return (
       <Screen>
-        <p className="font-pixel text-3xl text-foreground rise" data-testid="text-cleared">pool cleared</p>
-        <p className="mt-3 text-xs text-muted-foreground rise" style={{ animationDelay: "150ms" }}>{pool.length} questions · {role.name}</p>
-        <div className="mt-10 flex gap-6 rise" style={{ animationDelay: "300ms" }}>
-          <button onClick={restart} data-testid="button-restart" className="font-pixel text-sm border border-foreground px-5 py-2 hover:bg-foreground hover:text-background transition-colors">play again</button>
-          <Link href="/" data-testid="link-home" className="font-pixel text-sm px-5 py-2 text-muted-foreground hover:text-foreground">home</Link>
-        </div>
-        <p className="mt-6 text-[10px] text-muted-foreground/70 blink">continue?</p>
+        <button onClick={restart} data-testid="button-restart" className="rise font-pixel text-sm border border-foreground px-6 py-3 hover:bg-foreground hover:text-background transition-colors">start practice</button>
+        <p className="mt-4 text-[10px] text-muted-foreground/70 blink">press enter</p>
       </Screen>
     );
   }
@@ -111,7 +107,7 @@ export default function Practice() {
       <header className="flex items-center justify-between py-5 text-[11px] text-muted-foreground">
         <Link href="/" data-testid="link-exit" className="hover:text-foreground transition-colors">esc · exit</Link>
         <span className="border border-muted-foreground/40 px-1.5 py-0.5" data-testid="text-category">{q.category}</span>
-        <span className="font-pixel" data-testid="text-progress">{String(idx + 1).padStart(2, "0")} / {String(pool.length).padStart(2, "0")}</span>
+        <span className="w-[60px]" aria-hidden="true" />
       </header>
       <div className="h-px bg-muted-foreground/15 relative">
         <div className="absolute inset-y-0 left-0 w-full bg-foreground/60 origin-left transition-transform duration-500" style={{ transform: `scaleX(${(idx + (revealed ? 1 : 0)) / pool.length})` }} />
@@ -131,8 +127,8 @@ export default function Practice() {
             {mm}:{ss}
           </div>
           <div className="mt-2 h-4 text-[11px]">
-            {up && !revealed && <span className="font-pixel text-accent blink" data-testid="text-timesup">time's up</span>}
-            {revealed && <span className="text-muted-foreground">stopped at {LIMIT - left}s</span>}
+            {up && <span className="font-pixel text-accent" data-testid="text-timesup">time's up</span>}
+            {revealed && !up && <span className="text-muted-foreground">stopped at {LIMIT - left}s</span>}
             {!up && !revealed && <span className="text-muted-foreground">sketch it or say it out loud</span>}
           </div>
         </div>
