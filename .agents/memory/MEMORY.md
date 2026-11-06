@@ -1,1 +1,2 @@
 - [Lowercase-only UI](lowercase-fonts.md) — all text lowercase; display fonts must have lowercase glyphs (silkscreen doesn't)
+- [GitHub publishing](github-publishing.md) — github connector attaches but exposes no credentials here; readme screenshots made via headless chromium
