@@ -119,4 +119,4 @@ Built by **Rodrigo Puente Tellería** — a Mechanical Engineering student at th
 
 Feedback and bug reports are welcome through GitHub Issues. For a bug report, include the page, expected behavior, and what happened.
 
-[LinkedIn](www.linkedin.com/in/rodrigo-puente-tellería-413689251)
+[LinkedIn](https://www.linkedin.com/in/rodrigo-puente-tellería-413689251/)
