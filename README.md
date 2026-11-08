@@ -10,6 +10,10 @@ A minimalist, arcade-style web app for practicing internship interview answers o
 
 In the midst of applying to (literally) hundreds of internships during my junior year of college, I realized there was no specific tool for practicing the typical interview questions out loud and then seeing a clear structure of how to answer said question, in an intuitive environment. For this reason, I decided to solve this issue, and build a simple tool that would help me prepare for my interviews; the product I came up with is **intern**.
 
+## Development approach
+
+I defined the product concept, prioritized features, and iterated on the user experience using AI-assisted software development in Replit. I used AI tools to help implement and troubleshoot the application while directing requirements and reviewing behavior through repeated testing.
+
 ## Features
 
 - **11 roles, 50 questions each (550 total).** Every role has its own question bank, shuffled into a new order each session with no repeats until all 50 are done.
