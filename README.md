@@ -4,6 +4,8 @@
 
 A minimalist, arcade-style web app for practicing internship interview answers out loud, against a clock, and then checking your answer against a clear structure.
 
+**[Open intern →](https://intern-ropuentet.replit.app)**
+
 ![intern home screen with the role list](docs/screenshots/home.png)
 
 ## Why I built it
