@@ -8,16 +8,16 @@ A minimalist, arcade-style web app for practicing internship interview answers o
 
 ## Why I built it
 
-As a student applying for internships in several different fields, I wanted a simple way to rehearse answers the way interviews actually feel: one question at a time, under time pressure, with nobody watching. Most prep resources are long lists of questions to read. I wanted something that makes me *speak* an answer first, then shows a compact outline of how a strong answer could be organized so I can see what I missed.
+In the midst of applying to (literally) hundreds of internships during my junior year of college, I realized there was no specific tool for practicing the typical interview questions out loud and then seeing a clear structure of how to answer said question, in an intuitive environment. For this reason, I decided to solve this issue, and build a simple tool that would help me prepare for my interviews; the product I came up with is **intern**.
 
 ## Features
 
 - **11 roles, 50 questions each (550 total).** Every role has its own question bank, shuffled into a new order each session with no repeats until all 50 are done.
-- **90-second countdown** per question. The timer turns the accent color in the last 10 seconds. When it hits 0:00 the app shows "time's up" and reveals the answer structure automatically.
+- **90-second countdown** per question. The timer turns the accent color in the last 10 seconds. When it hits 0:00 the app shows "time's up" and reveals the answer structure automatically, to ensure understanding.
 - **Answer mind maps.** Pressing *done* stops the clock (e.g. "stopped at 34s") and reveals a small mind map. It shows a core framework (such as `star` or `clarify → design → scale`), 3–5 numbered steps with short cues, and a row of keywords worth saying out loud.
 - **Question categories.** Each question is labeled behavioral, situational, technical, or motivational.
 - **Keyboard-first, works on mobile.** On phones the mind map switches to a vertical layout.
-- **Deliberately minimal.** Black and white, all lowercase, no accounts, no scores, no stats.
+- **Deliberately minimal.** Black and white, all lowercase, no accounts, no scores, no stats — straight to the point.
 
 | question + timer | answer mind map |
 | --- | --- |
@@ -27,7 +27,7 @@ As a student applying for internships in several different fields, I wanted a si
 
 ## Supported roles
 
-All roles have 50 questions each.
+All roles have 50 questions each. More to come...
 
 | role | focus areas |
 | --- | --- |
@@ -106,11 +106,17 @@ The question bank and the suggested answer frameworks were written with **Replit
 - **It is not expert-reviewed.** Treat the mind maps as one reasonable way to structure an answer, not the correct answer. Check technical details against your coursework and the specific company.
 - **Your answers are not recorded or scored.** The app never uses the microphone, stores responses, or grades you. The comparison is up to you.
 
-## Current limitations
+## Simple by design
 
-- One fixed 90-second limit for every question. There is no pause and no custom timer, which is tight for system-design or valuation walk-throughs.
-- No progress saving, history, or favorites. Refreshing or leaving starts a new shuffle.
-- Generic behavioral questions (e.g. "tell me about yourself") repeat across roles with role-specific cues.
-- On the home screen, after *clicking* a role, Enter selects that role again instead of starting practice. Use the start button, or the arrow keys before pressing Enter.
-- Keyboard hints are hidden on phones. Use the on-screen buttons instead.
-- The countdown is not announced to screen readers, and some small gray text may be hard to read.
+- **90-second practice rounds** encourage concise, structured answers. For longer technical questions, practice outlining your approach.
+- **No accounts or setup** — choose a role and begin.
+- **Fresh practice each visit**, with shuffled questions and no saved history.
+- **Self-guided review**, using suggested mind maps to reflect on your answer.
+
+## Author
+
+Built by **Rodrigo Puente Tellería** — a Mechanical Engineering student at the University of Colorado Boulder with a Minor in Business, exploring product development/management, and applied AI for making specified workflows more efficient.
+
+Feedback and bug reports are welcome through GitHub Issues. For a bug report, include the page, expected behavior, and what happened.
+
+[LinkedIn](www.linkedin.com/in/rodrigo-puente-tellería-413689251)
